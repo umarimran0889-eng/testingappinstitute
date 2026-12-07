@@ -35,6 +35,15 @@ export default async function CoursePage({ params }: Props) {
         </div>
       </section>
 
+      {c.slug === "applied-ai" && (
+        <section className="section">
+          <div className="container">
+            <h2>Who provides this course</h2>
+            <p>The Applied AI programme is provided by Hope Institute. It runs for 12 weeks and costs PKR 60,000, or PKR 20,000 per month. Classes are live, Monday, Wednesday and Friday, 7:00 to 9:00 PM, online across Pakistan or onsite in Bahria Town, Lahore.</p>
+          </div>
+        </section>
+      )}
+
       <section className="section soft">
         <div className="container grid c2">
           <div className="card">
