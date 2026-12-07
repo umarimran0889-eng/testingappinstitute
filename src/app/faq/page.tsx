@@ -16,6 +16,9 @@ const faqs = [
   ["Can I work or study alongside?", "Yes. Classes are three evenings a week."],
   ["Is it a safe space for women?", "Yes, and we actively encourage women to apply. There is a signed code of conduct and a named contact for concerns. Parents are welcome to ask questions."],
   ["How do I apply?", "Use the application form, or contact us by WhatsApp or phone. We respond within two working days and hold a short conversation, not a technical test."],
+  ["What happens after I apply?", "We review your application within 2 working days. Shortlisted applicants are invited to a 15-minute conversation. On acceptance you receive an offer letter and onboarding details. Registration is confirmed on receipt of the first month's fee."],
+  ["What do you look for in applicants?", "Curiosity, willingness to do the work and clear motivation. We do not screen on perfect grades or fluent English; we screen on commitment to attend and put in the hours."],
+  ["How is the fee billed?", "Fees are billed monthly. A one-time registration fee of PKR 10,000 applies on enrolment and is non-refundable."],
 ];
 
 export default function FAQ() {
