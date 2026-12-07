@@ -19,6 +19,10 @@ const faqs = [
   ["What happens after I apply?", "We review your application within 2 working days. Shortlisted applicants are invited to a 15-minute conversation. On acceptance you receive an offer letter and onboarding details. Registration is confirmed on receipt of the first month's fee."],
   ["What do you look for in applicants?", "Curiosity, willingness to do the work and clear motivation. We do not screen on perfect grades or fluent English; we screen on commitment to attend and put in the hours."],
   ["How is the fee billed?", "Fees are billed monthly. A one-time registration fee of PKR 10,000 applies on enrolment and is non-refundable."],
+  ["How long is each course?", "Applied AI and Full Stack Web Development each run for 12 weeks. Digital Marketing + SEO, Graphic Design & Video Editing and E-commerce each run for 8 weeks."],
+  ["What are the class timings?", "Applied AI runs Monday, Wednesday and Friday, 7:00 to 9:00 PM. Full Stack Web Development runs Tuesday, Thursday and Saturday, 7:00 to 9:00 PM. Digital Marketing + SEO runs Monday, Wednesday and Friday, 5:30 to 7:00 PM. Graphic Design & Video Editing runs Tuesday, Thursday and Saturday, 5:30 to 7:00 PM. E-commerce timings are to be announced."],
+  ["What will I have to show at the end of a course?", "Every course ends with real projects you can show: code on GitHub, live demos and case studies. Instructors review your work against professional standards, not exam marks."],
+  ["Where are you based and how can I contact you?", "We are based in Bahria Town, Lahore, Pakistan, with classes online across Pakistan. You can call 042 3643 6211, message us on WhatsApp on +92 311 1146 839, or email hello@linvexinstitute.com."],
 ];
 
 export default function FAQ() {
