@@ -120,7 +120,7 @@ export default function Home() {
       </section>
 
       <section className="section soft" style={{ textAlign: "center" }}>
-        <h4>More information</h4>
+        <h3 style={{ fontSize: "1em", lineHeight: 1.6, letterSpacing: "normal", margin: "1.33em 0" }}>More information</h3>
         <p><a href="/programmes">Click here</a> to read more, or <a href="/about">click here</a> to learn about us.</p>
         <div className="container">
           <h2>Ready to build something real?</h2>
