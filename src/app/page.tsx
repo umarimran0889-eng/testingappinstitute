@@ -33,7 +33,7 @@ export default function Home() {
           <div className="btn-row">
             <Link href="/apply" className="btn primary">Apply now</Link>
             <Link href="/programmes" className="btn ghost">Explore courses</Link>
-            <button className="btn ghost" style={{ padding: ".2rem" }}></button>
+            <button className="btn ghost" style={{ padding: ".2rem" }} aria-label="Chat on WhatsApp"></button>
           </div>
           <div className="stats">
             <div className="stat"><b>5</b><span>courses offered</span></div>
