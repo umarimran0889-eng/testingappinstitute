@@ -7,17 +7,17 @@ export default function Footer() {
       <div className="container">
         <div className="cols">
           <div>
-            <img src="/logos/logo-white.svg" alt="Hope Institute" width={156} height={34} style={{ marginBottom: "1rem" }} />
+            <img src="/logos/logo-white.svg" alt="Hope Institute" width={156} height={34} loading="lazy" decoding="async" style={{ marginBottom: "1rem" }} />
             <p>Job-ready AI, tech and creative courses. Online across Pakistan, onsite in Bahria Town, Lahore.</p>
           </div>
           <div>
-            <h4>Courses</h4>
+            <h2 className="fh">Courses</h2>
             {courses.map((c) => (
               <Link key={c.slug} href={`/programmes/${c.slug}`}>{c.name}</Link>
             ))}
           </div>
           <div>
-            <h4>Institute</h4>
+            <h2 className="fh">Institute</h2>
             <Link href="/programmes">Programmes</Link>
             <Link href="/about">About</Link>
             <Link href="/outcomes">Outcomes</Link>
@@ -26,7 +26,7 @@ export default function Footer() {
             <Link href="/contact">Contact</Link>
           </div>
           <div>
-            <h4>Contact</h4>
+            <h2 className="fh">Contact</h2>
             <a href={site.whatsappLink}>WhatsApp {site.whatsapp}</a>
             <a href={`tel:${site.phone.replace(/\s/g, "")}`}>{site.phone}</a>
             <a href={`mailto:${site.email}`}>{site.email}</a>

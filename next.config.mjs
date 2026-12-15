@@ -9,8 +9,15 @@ const securityHeaders = [
 
 const nextConfig = {
   poweredByHeader: false,
+  compress: true,
+  reactStrictMode: true,
   async headers() {
-    return [{ source: "/(.*)", headers: securityHeaders }];
+    const assetCache = [{ key: "Cache-Control", value: "public, max-age=86400, stale-while-revalidate=604800" }];
+    return [
+      { source: "/(.*)", headers: securityHeaders },
+      { source: "/images/:path*", headers: assetCache },
+      { source: "/logos/:path*", headers: assetCache },
+    ];
   },
   async redirects() {
     return [

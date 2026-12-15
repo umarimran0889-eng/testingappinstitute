@@ -33,7 +33,7 @@ export default function Home() {
             <div className="stat"><b>25</b><span>max seats per cohort</span></div>
           </div>
           </div>
-          <img src="/images/hero.svg" alt="Illustration of code on a laptop" width={800} height={600} style={{ width: "100%", height: "auto", borderRadius: 24 }} />
+          <img src="/images/hero.svg" alt="Illustration of code on a laptop" width={800} height={600} fetchPriority="high" decoding="async" style={{ width: "100%", height: "auto", borderRadius: 24 }} />
         </div>
       </section>
 
@@ -93,7 +93,7 @@ export default function Home() {
             <p className="eyebrow">The campus</p>
             <h2>Onsite in Bahria Town, or online from anywhere.</h2>
             <p className="lead">Online students get live classes and recordings, with the same instructor and the same material.</p>
-            <img src="/images/campus.svg" alt="Illustration of the Bahria Town campus" width={800} height={500} style={{ width: "100%", height: "auto", borderRadius: 16, marginTop: "1rem" }} />
+            <img src="/images/campus.svg" alt="Illustration of the Bahria Town campus" width={800} height={500} loading="lazy" decoding="async" style={{ width: "100%", height: "auto", borderRadius: 16, marginTop: "1rem" }} />
           </div>
           <ul className="clean">
             <li><strong>Location:</strong> Bahria Town, Lahore</li>
