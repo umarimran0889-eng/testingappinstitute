@@ -1,8 +1,13 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import CourseCard from "@/components/CourseCard";
 import { courses, pkr, site } from "@/lib/courses";
 import campusLarge from "../../public/images/campus-large.png";
+
+export const metadata: Metadata = {
+  description: "Job-ready courses in AI, web development, design, marketing and e-commerce, taught by working practitioners in Lahore and online.",
+};
 
 const why = [
   ["Practitioner instructors", "Taught by people who build and ship products for paying clients."],
