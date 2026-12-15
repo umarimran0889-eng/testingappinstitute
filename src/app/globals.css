@@ -1,6 +1,6 @@
 :root {
   --ink: #111418;
-  --muted: #b4b9c0;
+  --muted: #5a6270;
   --line: #e3e6ea;
   --bg: #ffffff;
   --soft: #f5f6f8;
@@ -12,7 +12,7 @@
 html { scroll-behavior: smooth; }
 body {
   margin: 0;
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-family: var(--font-roboto), system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   color: var(--ink);
   background: var(--bg);
   line-height: 1.6;
@@ -97,7 +97,8 @@ ul.clean li { padding: .4rem 0; border-bottom: 1px solid var(--line); }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
 .eyebrow { font-size: 9px; }
-footer.site { font-size: 10px; color: #3a4252; }
+footer.site { font-size: 10px; color: #8a94a6; }
 footer.site a { padding: 0; font-size: 9px; }
+footer.site .cols > div > a { display: block; min-height: 24px; line-height: 24px; padding: 4px 0; }
 nav.main a { font-size: 10px; padding: 0 2px; }
-.card p, .lead { color: #c4c8ce; }
+.card p, .lead { color: #5a6270; }
