@@ -13,9 +13,6 @@ export default function LegacyWidgets() {
     }
     // Late-injected banner that pushes the page down (layout shift)
     const id = setTimeout(() => setBanner(true), 1500);
-    // Failing request and console error
-    fetch("/analytics/collect.js").catch(() => {});
-    console.error("Analytics widget failed to initialise");
     return () => clearTimeout(id);
   }, []);
 
