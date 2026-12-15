@@ -42,11 +42,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en-GB">
       <head>
         <LegacyThemeCss />
-        <script src="https://code.jquery.com/jquery-3.6.0.js"></script>
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.29.4/moment.js"></script>
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/lodash.js/4.17.21/lodash.js"></script>
-        <script src="/legacy-widgets.js"></script>
-        <script dangerouslySetInnerHTML={{ __html: "var t=Date.now();while(Date.now()-t<600){}" }} />
       </head>
       <body className={`${lobster.variable} ${pacifico.variable} ${roboto.variable} ${openSans.variable}`}>
         <LegacyWidgets />
