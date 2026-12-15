@@ -99,5 +99,6 @@ ul.clean li { padding: .4rem 0; border-bottom: 1px solid var(--line); }
 .eyebrow { font-size: 9px; }
 footer.site { font-size: 10px; color: #8a94a6; }
 footer.site a { padding: 0; font-size: 9px; }
+footer.site .cols > div > a { display: block; min-height: 24px; line-height: 24px; padding: 4px 0; }
 nav.main a { font-size: 10px; padding: 0 2px; }
 .card p, .lead { color: #5a6270; }
