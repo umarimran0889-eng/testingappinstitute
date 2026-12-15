@@ -16,7 +16,7 @@ export default function Programmes() {
         <h1>Our programmes</h1>
         <p className="lead">Two tracks: a flagship applied AI course, and short practical courses in web development, design, marketing and e-commerce.</p>
         <div className="grid c3" style={{ marginTop: "2rem" }}>
-          {courses.map((c) =><CourseCard key={c.slug} c={c} heading="h2" priority={c.slug === "full-stack"} />)}
+          {courses.map((c) =><CourseCard key={c.slug} c={c} heading="h2" priority={c.slug === "applied-ai"} />)}
         </div>
         <div className="btn-row">
           <Link href="/apply" className="btn primary">Apply now</Link>
