@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Terms and Conditions",
-  description: "Terms for enrolment and use of Hope Institute courses and website.",
 };
 
 export default function Terms() {

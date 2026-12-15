@@ -32,9 +32,9 @@ export default function ContactForm() {
   return (
     <form className="stack" onSubmit={onSubmit} noValidate>
       <input className="hp" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" />
-      <label>Name *<input name="name" autoComplete="name" required />{errors.name && <span className="err">{errors.name}</span>}</label>
-      <label>Email *<input name="email" type="email" autoComplete="email" required />{errors.email && <span className="err">{errors.email}</span>}</label>
-      <label>Message *<textarea name="message" rows={5} required />{errors.message && <span className="err">{errors.message}</span>}</label>
+      <label><input name="name" placeholder="Name" required />{errors.name && <span className="err">{errors.name}</span>}</label>
+      <label><input name="email" type="email" placeholder="Email" required />{errors.email && <span className="err">{errors.email}</span>}</label>
+      <label><textarea name="message" rows={5} placeholder="Message" required />{errors.message && <span className="err">{errors.message}</span>}</label>
       {errors.form && <span className="err">{errors.form}</span>}
       <button className="btn primary" disabled={busy}>{busy ? "Sending..." : "Send message"}</button>
     </form>

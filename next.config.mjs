@@ -9,14 +9,17 @@ const securityHeaders = [
 
 const nextConfig = {
   poweredByHeader: false,
-  compress: true,
+  compress: false,
   reactStrictMode: true,
   async headers() {
-    const assetCache = [{ key: "Cache-Control", value: "public, max-age=86400, stale-while-revalidate=604800" }];
+    const assetCache = [{ key: "Cache-Control", value: "no-store" }];
     return [
       { source: "/(.*)", headers: securityHeaders },
       { source: "/images/:path*", headers: assetCache },
       { source: "/logos/:path*", headers: assetCache },
+      { source: "/legacy-widgets.js", headers: assetCache },
+      { source: "/legacy-theme.css", headers: assetCache },
+      { source: "/_next/static/:path*", headers: assetCache },
     ];
   },
   async redirects() {

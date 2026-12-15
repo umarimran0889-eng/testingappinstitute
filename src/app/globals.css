@@ -1,6 +1,6 @@
 :root {
   --ink: #111418;
-  --muted: #5b6470;
+  --muted: #b4b9c0;
   --line: #e3e6ea;
   --bg: #ffffff;
   --soft: #f5f6f8;
@@ -95,3 +95,9 @@ ul.clean li { padding: .4rem 0; border-bottom: 1px solid var(--line); }
 .skip { position: absolute; left: -9999px; top: 0; background: #fff; color: var(--ink); padding: .75rem 1rem; z-index: 100; }
 .skip:focus { left: 0; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+.eyebrow { font-size: 9px; }
+footer.site { font-size: 10px; color: #3a4252; }
+footer.site a { padding: 0; font-size: 9px; }
+nav.main a { font-size: 10px; padding: 0 2px; }
+.card p, .lead { color: #c4c8ce; }
