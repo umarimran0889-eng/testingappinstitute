@@ -38,7 +38,8 @@ export default function About() {
 
       <section className="section">
         <div className="container">
-          <p className="eyebrow">Who this is for</p>
+          <p className="eyebrow">Audience</p>
+          <h2>Who this is for</h2>
           <div className="grid c3">
             <div className="card"><h3>Students</h3><p>A portfolio over paper, industry tools, and a merit-based route to internships.</p></div>
             <div className="card"><h3>Working professionals</h3><p>Evening classes three days a week, with recordings for revision.</p></div>
@@ -53,7 +54,7 @@ export default function About() {
           <h2>Meet the instructors</h2>
           <div className="grid c3" style={{ marginTop: "1.5rem" }}>
             <div className="card">
-              <img src="/images/instructor.svg" alt="Demo portrait placeholder" width={400} height={400} style={{ width: "100%", height: "auto", borderRadius: 12, marginBottom: "1rem" }} />
+              <img src="/images/instructor.svg" alt="Demo portrait placeholder" width={400} height={400} loading="lazy" decoding="async" style={{ width: "100%", height: "auto", borderRadius: 12, marginBottom: "1rem" }} />
               <h3>Shoaib Raza</h3>
               <p style={{ color: "var(--muted)" }}>Applied AI instructor. BS Computer Science; senior full stack and AI engineer with 5+ years in industry.</p>
               <p className="meta">React, Next.js, Node.js, Python, PyTorch, scikit-learn, Hugging Face</p>

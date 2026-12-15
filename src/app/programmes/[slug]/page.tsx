@@ -31,7 +31,7 @@ export default async function CoursePage({ params }: Props) {
             <a href={site.whatsappLink} className="btn ghost">Chat on WhatsApp</a>
           </div>
           </div>
-          <img src={`/images/course-${c.slug}.svg`} alt="" width={400} height={300} style={{ width: "100%", height: "auto", borderRadius: 20 }} />
+          <img src={`/images/course-${c.slug}.svg`} alt="" width={400} height={300} fetchPriority="high" decoding="async" style={{ width: "100%", height: "auto", borderRadius: 20 }} />
         </div>
       </section>
 
@@ -47,7 +47,7 @@ export default async function CoursePage({ params }: Props) {
       <section className="section soft">
         <div className="container grid c2">
           <div className="card">
-            <h3>Key facts</h3>
+            <h2 className="as-h3">Key facts</h2>
             <ul className="clean">
               <li><strong>Duration:</strong> {c.weeks} weeks</li>
               <li><strong>Schedule:</strong> {c.schedule}</li>
@@ -57,7 +57,7 @@ export default async function CoursePage({ params }: Props) {
             </ul>
           </div>
           <div className="card">
-            <h3>Fees</h3>
+            <h2 className="as-h3">Fees</h2>
             <ul className="clean">
               <li><strong>Monthly:</strong> {pkr(c.monthly)}</li>
               <li><strong>Total programme fee:</strong> {pkr(c.total)}</li>

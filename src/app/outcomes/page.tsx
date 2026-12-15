@@ -19,7 +19,7 @@ export default function Outcomes() {
         <p className="lead">We do not guarantee jobs. We commit to the inputs that make jobs and freelance work likely.</p>
         <div className="grid c2" style={{ marginTop: "2rem" }}>
           {items.map(([t, d]) => (
-            <div className="card" key={t}><h3>{t}</h3><p>{d}</p></div>
+            <div className="card" key={t}><h2 className="as-h3">{t}</h2><p>{d}</p></div>
           ))}
         </div>
         <div className="btn-row"><Link href="/apply" className="btn primary">Apply now</Link></div>

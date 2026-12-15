@@ -16,16 +16,16 @@ export default async function Apply({ searchParams }: { searchParams: Promise<{ 
           <ApplyForm initial={initial} />
         </div>
         <div>
-          <h3>What happens next</h3>
+          <h2 className="as-h3">What happens next</h2>
           <ul className="clean">
             <li>We review your application within 2 working days.</li>
             <li>Shortlisted applicants are invited to a 15-minute conversation.</li>
             <li>On acceptance you receive an offer letter and onboarding details.</li>
             <li>Registration is confirmed on receipt of the first month&apos;s fee.</li>
           </ul>
-          <h3 style={{ marginTop: "2rem" }}>What we look for</h3>
+          <h2 className="as-h3" style={{ marginTop: "2rem" }}>What we look for</h2>
           <p>Curiosity, willingness to do the work and clear motivation. We do not screen on perfect grades or fluent English; we screen on commitment to attend and put in the hours.</p>
-          <h3 style={{ marginTop: "2rem" }}>Fees and schedule</h3>
+          <h2 className="as-h3" style={{ marginTop: "2rem" }}>Fees and schedule</h2>
           <div className="table-wrap">
             <table>
               <thead><tr><th>Course</th><th>Monthly</th><th>Total</th><th>Weeks</th></tr></thead>
