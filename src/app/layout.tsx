@@ -1,12 +1,14 @@
 import type { Metadata, Viewport } from "next";
+import dynamic from "next/dynamic";
 import { Lobster, Pacifico, Roboto, Open_Sans } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import WhatsAppFloat from "@/components/WhatsAppFloat";
-import LegacyWidgets from "@/components/LegacyWidgets";
 import LegacyThemeCss from "@/components/LegacyThemeCss";
 import { SITE_URL, site } from "@/lib/courses";
+
+const LegacyWidgets = dynamic(() => import("@/components/LegacyWidgets"));
 
 const lobster = Lobster({ weight: "400", subsets: ["latin"], display: "swap", variable: "--font-lobster" });
 const pacifico = Pacifico({ weight: "400", subsets: ["latin"], display: "swap", variable: "--font-pacifico" });
