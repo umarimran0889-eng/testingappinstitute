@@ -5,7 +5,6 @@ import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import WhatsAppFloat from "@/components/WhatsAppFloat";
-import LegacyThemeCss from "@/components/LegacyThemeCss";
 import { SITE_URL, site } from "@/lib/courses";
 
 const LegacyWidgets = dynamic(() => import("@/components/LegacyWidgets"));
@@ -42,9 +41,6 @@ export const viewport: Viewport = { width: "device-width", initialScale: 1 };
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en-GB">
-      <head>
-        <LegacyThemeCss />
-      </head>
       <body className={`${lobster.variable} ${pacifico.variable} ${roboto.variable} ${openSans.variable}`}>
         <LegacyWidgets />
         <Header />
