@@ -3,7 +3,10 @@ import Link from "next/link";
 import CourseCard from "@/components/CourseCard";
 import { courses, site } from "@/lib/courses";
 
-export const metadata: Metadata = { title: "Programmes" };
+export const metadata: Metadata = {
+  title: "Programmes",
+  description: "Two tracks: a flagship applied AI course, and short practical courses in web development, design, marketing and e-commerce.",
+};
 
 export default function Programmes() {
   return (

@@ -2,7 +2,10 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { site } from "@/lib/courses";
 
-export const metadata: Metadata = { title: "About" };
+export const metadata: Metadata = {
+  title: "About",
+  description: "Hope Institute teaches you to build with AI: five job-ready courses, 8 to 12 weeks each, onsite in Bahria Town, Lahore or online.",
+};
 
 export default function About() {
   return (

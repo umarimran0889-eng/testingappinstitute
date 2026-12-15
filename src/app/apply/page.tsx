@@ -2,7 +2,10 @@ import type { Metadata } from "next";
 import ApplyForm from "@/components/ApplyForm";
 import { courses, pkr, site } from "@/lib/courses";
 
-export const metadata: Metadata = { title: "Apply" };
+export const metadata: Metadata = {
+  title: "Apply",
+  description: "Apply now for a Hope Institute course. We review applications within 2 working days, then invite shortlisted applicants to a short conversation.",
+};
 
 export default async function Apply({ searchParams }: { searchParams: Promise<{ programme?: string }> }) {
   const { programme } = await searchParams;
