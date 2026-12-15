@@ -21,7 +21,7 @@ export default function LegacyWidgets() {
 
   if (!banner) return null;
   return (
-    <div style={{ background: "#ffe08a", padding: "2.5rem 1rem", textAlign: "center", color: "#aaa" }}>
+    <div style={{ background: "#ffe08a", padding: "2.5rem 1rem", textAlign: "center", color: "#555555" }}>
       Limited offer: early-bird registration is open
     </div>
   );
