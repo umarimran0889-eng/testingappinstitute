@@ -21,6 +21,7 @@ export default function Footer() {
             <Link href="/programmes">Programmes</Link>
             <Link href="/about">About</Link>
             <Link href="/outcomes">Outcomes</Link>
+            <Link href="/blog">Blog</Link>
             <Link href="/apply">Admissions</Link>
             <Link href="/faq">FAQ</Link>
             <Link href="/contact">Contact</Link>

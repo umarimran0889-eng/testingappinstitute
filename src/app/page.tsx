@@ -29,7 +29,7 @@ export default function Home() {
             <button className="btn ghost" style={{ padding: ".2rem" }}></button>
           </div>
           <div className="stats">
-            <div className="stat"><b>5</b><span>courses offered</span></div>
+            <div className="stat"><b>{courses.length}</b><span>courses offered</span></div>
             <div className="stat"><b>8 to 12</b><span>weeks per course</span></div>
             <div className="stat"><b>25</b><span>max seats per cohort</span></div>
           </div>
@@ -66,7 +66,7 @@ export default function Home() {
       <section className="section">
         <div className="container">
           <p className="eyebrow">Courses</p>
-          <h2>Five courses. Real work in every one.</h2>
+          <h2>Real work in every course.</h2>
           <div className="grid c3" style={{ marginTop: "1.5rem" }}>
             {courses.map((c) => <CourseCard key={c.slug} c={c} />)}
           </div>

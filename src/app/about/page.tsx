@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { site } from "@/lib/courses";
+import { courses, site } from "@/lib/courses";
 
 export const metadata: Metadata = { title: "About" };
 
@@ -9,10 +9,10 @@ export default function About() {
     <>
       <section className="hero">
         <div className="container">
-          <p className="eyebrow">Bahria Town, Lahore · Five job-ready courses</p>
+          <p className="eyebrow">Bahria Town, Lahore · Job-ready courses</p>
           <h1>We do not teach AI.<br /><em>We teach you to build with it.</em></h1>
           <div className="stats">
-            <div className="stat"><b>5</b><span>courses</span></div>
+            <div className="stat"><b>{courses.length}</b><span>courses</span></div>
             <div className="stat"><b>8 to 12</b><span>weeks</span></div>
             <div className="stat"><b>25</b><span>seats per cohort</span></div>
             <div className="stat"><b>Both</b><span>onsite and online</span></div>

@@ -11,6 +11,7 @@ export default function Header() {
           <Link href="/programmes">Programmes</Link>
           <Link href="/about">About</Link>
           <Link href="/outcomes">Outcomes</Link>
+          <Link href="/blog">Blog</Link>
           <Link href="/faq">FAQ</Link>
           <Link href="/contact">Contact</Link>
           <Link href="/apply" className="btn primary" style={{ padding: ".5rem 1rem" }}>
@@ -23,6 +24,7 @@ export default function Header() {
             <Link href="/programmes">Programmes</Link>
             <Link href="/about">About</Link>
             <Link href="/outcomes">Outcomes</Link>
+            <Link href="/blog">Blog</Link>
             <Link href="/faq">FAQ</Link>
             <Link href="/contact">Contact</Link>
             <Link href="/apply">Apply now</Link>
