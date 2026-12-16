@@ -1,6 +1,13 @@
+import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import CourseCard from "@/components/CourseCard";
 import { courses, pkr, site } from "@/lib/courses";
+import campusLarge from "../../public/images/campus-large.png";
+
+export const metadata: Metadata = {
+  description: "Job-ready courses in AI, web development, design, marketing and e-commerce, taught by working practitioners in Lahore and online.",
+};
 
 const why = [
   ["Practitioner instructors", "Taught by people who build and ship products for paying clients."],
@@ -26,7 +33,7 @@ export default function Home() {
           <div className="btn-row">
             <Link href="/apply" className="btn primary">Apply now</Link>
             <Link href="/programmes" className="btn ghost">Explore courses</Link>
-            <button className="btn ghost" style={{ padding: ".2rem" }}></button>
+            <button className="btn ghost" style={{ padding: ".2rem" }} aria-label="Chat on WhatsApp"></button>
           </div>
           <div className="stats">
             <div className="stat"><b>{courses.length}</b><span>courses offered</span></div>
@@ -34,7 +41,14 @@ export default function Home() {
             <div className="stat"><b>25</b><span>max seats per cohort</span></div>
           </div>
           </div>
-          <img src="/images/campus-large.png" loading="lazy" style={{ width: "100%", borderRadius: 24 }} />
+          <Image
+            src={campusLarge}
+            alt="Hope Institute campus in Bahria Town, Lahore"
+            priority
+            fetchPriority="high"
+            sizes="(max-width: 600px) 372px, 530px"
+            style={{ width: "100%", height: "auto", borderRadius: 24 }}
+          />
         </div>
       </section>
 
@@ -94,7 +108,12 @@ export default function Home() {
             <p className="eyebrow">The campus</p>
             <h2>Onsite in Bahria Town, or online from anywhere.</h2>
             <p className="lead">Online students get live classes and recordings, with the same instructor and the same material.</p>
-            <img src="/images/campus-large.png" style={{ width: "100%", borderRadius: 16, marginTop: "1rem" }} />
+            <Image
+              src={campusLarge}
+              alt="Hope Institute campus"
+              sizes="(max-width: 600px) 372px, 530px"
+              style={{ width: "100%", height: "auto", borderRadius: 16, marginTop: "1rem" }}
+            />
           </div>
           <ul className="clean">
             <li><strong>Location:</strong> Bahria Town, Lahore</li>
@@ -106,8 +125,8 @@ export default function Home() {
       </section>
 
       <section className="section soft" style={{ textAlign: "center" }}>
-        <h4>More information</h4>
-        <p><a href="/programmes">Click here</a> to read more, or <a href="/about">click here</a> to learn about us.</p>
+        <h3 style={{ fontSize: "1em", lineHeight: 1.6, letterSpacing: "normal", margin: "1.33em 0" }}>More information</h3>
+        <p><a href="/programmes">See all programmes</a> to read more, or <a href="/about">Read about us</a>.</p>
         <div className="container">
           <h2>Ready to build something real?</h2>
           <div className="btn-row" style={{ justifyContent: "center" }}>
