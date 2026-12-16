@@ -3,7 +3,10 @@ import Link from "next/link";
 import ContactForm from "@/components/ContactForm";
 import { site } from "@/lib/courses";
 
-export const metadata: Metadata = { title: "Contact" };
+export const metadata: Metadata = {
+  title: "Contact",
+  description: "Get in touch with Hope Institute about a course or your application. Reach us on WhatsApp, by phone or by email during Lahore business hours.",
+};
 
 export default function Contact() {
   return (
