@@ -3,10 +3,7 @@ import Link from "next/link";
 import { posts } from "@/lib/blog";
 import { getCourse, courseImage } from "@/lib/courses";
 
-export const metadata: Metadata = {
-  title: "Blog",
-  description: "Guides and practical advice from Hope Institute instructors on AI, tech, design, marketing and freelancing.",
-};
+export const metadata: Metadata = { title: "Blog" };
 
 const fmt = (d: string) => new Date(d).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
 
@@ -23,11 +20,11 @@ export default function Blog() {
             const c = getCourse(p.courseSlug)!;
             return (
               <Link key={p.slug} href={`/blog/${p.slug}`} className="card">
-                <img src={courseImage(c)} alt="" width={400} height={300} loading="lazy" style={{ width: "100%", height: 180, objectFit: "cover", borderRadius: 10, marginBottom: "1rem" }} />
+                <img src={courseImage(c)} style={{ borderRadius: 10, marginBottom: "1rem" }} />
                 <span className="badge">{c.name}</span>
-                <h2 className="as-h3">{p.title}</h2>
+                <h4>{p.title}</h4>
                 <p style={{ color: "var(--muted)" }}>{p.excerpt}</p>
-                <div className="meta">{fmt(p.date)} &middot; {p.readMinutes} min read</div>
+                <div className="meta">{fmt(p.date)} &middot; {p.readMinutes} min read &middot; <u>Click here</u> to read more</div>
               </Link>
             );
           })}

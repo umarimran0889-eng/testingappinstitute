@@ -31,3 +31,18 @@ problems. The optimised version is on `main`. The problems below are seeded on p
 - No meta description on any page; page title is just "Home" on the home page.
 - Non-descriptive link text ("click here").
 - Tiny text and tiny tap targets in the nav and footer.
+
+## Added on `more-courses-and-blog` (new courses and blog)
+- The 10 new course photos in `public/images/courses/` are deliberately oversized (2800 px wide, quality 95,
+  10.5 MB in total) and shown scaled down by CSS. No `srcset`, no modern format.
+- Course cards, course pages, blog index and blog posts: images have no `alt` attribute and no `width`/`height`
+  (layout shift); the course-page image is lazy-loaded above the fold.
+- Heading levels skipped on the blog (`h4` card titles under the `h1`, `h5` on posts).
+- Non-descriptive link text on blog cards ("Click here").
+- Blog pages have no meta description.
+- Everything seeded earlier in this file (blocking scripts, long tasks, banner shift, no caching or compression,
+  tiny low-contrast text, zoom disabled) applies to the new pages through the shared layout.
+
+## Kept healthy on purpose (so tools can crawl the site)
+- `robots.txt` allows everything except `/api/`; no `noindex` anywhere; `sitemap.xml` lists every page with
+  absolute URLs; every page returns 200 with a title; internal links resolve.

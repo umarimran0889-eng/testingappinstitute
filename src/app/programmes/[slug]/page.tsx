@@ -33,7 +33,7 @@ export default async function CoursePage({ params }: Props) {
           </div>
           </div>
           <div>
-            <img src={courseImage(c)} alt={`${c.name} course`} width={400} height={300} fetchPriority="high" decoding="async" style={{ width: "100%", height: "auto", aspectRatio: "4 / 3", objectFit: "cover", borderRadius: 20 }} />
+            <img src={courseImage(c)} loading="lazy" style={{ borderRadius: 20 }} />
             {c.credit && (
               <p style={{ fontSize: ".8rem", color: "var(--muted)", margin: ".4rem 0 0" }}>
                 Photo by <a href={c.credit.url} rel="noopener noreferrer" target="_blank" style={{ textDecoration: "underline" }}>{c.credit.name}</a> on Unsplash

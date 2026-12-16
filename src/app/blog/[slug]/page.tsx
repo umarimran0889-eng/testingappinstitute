@@ -12,7 +12,7 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const p = getPost((await params).slug);
-  return p ? { title: p.title, description: p.excerpt } : { title: "Blog" };
+  return { title: p ? p.title : "Blog" };
 }
 
 export default async function Post({ params }: Props) {
@@ -27,7 +27,7 @@ export default async function Post({ params }: Props) {
         <p className="eyebrow"><Link href="/blog">Blog</Link> / {c.name}</p>
         <h1>{p.title}</h1>
         <p style={{ color: "var(--muted)" }}>{date} &middot; {p.readMinutes} min read &middot; Hope Institute</p>
-        <img src={courseImage(c)} alt={`${c.name} course`} width={1200} height={800} style={{ width: "100%", height: "auto", borderRadius: 16, margin: "1rem 0 .25rem" }} />
+        <img src={courseImage(c)} style={{ borderRadius: 16, margin: "1rem 0 .25rem" }} />
         {c.credit && (
           <p style={{ fontSize: ".8rem", color: "var(--muted)" }}>
             Photo by <a href={c.credit.url} rel="noopener noreferrer" target="_blank" style={{ textDecoration: "underline" }}>{c.credit.name}</a> on Unsplash
@@ -35,7 +35,7 @@ export default async function Post({ params }: Props) {
         )}
         <p className="lead">{p.excerpt}</p>
         {p.body.map((para, i) => <p key={i}>{para}</p>)}
-        <h2 className="as-h3" style={{ marginTop: "2rem" }}>Key takeaways</h2>
+        <h5 style={{ marginTop: "2rem" }}>Key takeaways</h5>
         <ul className="clean">{p.takeaways.map((t) => <li key={t}>{t}</li>)}</ul>
         <div className="card" style={{ marginTop: "2rem" }}>
           <h2 className="as-h3">Learn this properly: {c.name}</h2>
