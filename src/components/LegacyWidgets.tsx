@@ -13,15 +13,12 @@ export default function LegacyWidgets() {
     }
     // Late-injected banner that pushes the page down (layout shift)
     const id = setTimeout(() => setBanner(true), 1500);
-    // Failing request and console error
-    fetch("/analytics/collect.js").catch(() => {});
-    console.error("Analytics widget failed to initialise");
     return () => clearTimeout(id);
   }, []);
 
   if (!banner) return null;
   return (
-    <div style={{ background: "#ffe08a", padding: "2.5rem 1rem", textAlign: "center", color: "#aaa" }}>
+    <div style={{ background: "#ffe08a", padding: "2.5rem 1rem", textAlign: "center", color: "#555555" }}>
       Limited offer: early-bird registration is open
     </div>
   );

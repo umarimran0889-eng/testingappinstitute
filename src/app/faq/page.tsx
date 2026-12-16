@@ -2,7 +2,10 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { site } from "@/lib/courses";
 
-export const metadata: Metadata = { title: "FAQ" };
+export const metadata: Metadata = {
+  title: "FAQ",
+  description: "Answers to the questions we get asked most about fees, class times, laptops, online study and applying to Hope Institute courses.",
+};
 
 const faqs = [
   ["Which course should I pick?", "Choose Applied AI if you want to build AI products. The four shorter courses suit you if you want job-ready skills or freelance income. Message us on WhatsApp for advice."],

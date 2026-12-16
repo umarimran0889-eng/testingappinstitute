@@ -1,7 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata: Metadata = { title: "Outcomes" };
+export const metadata: Metadata = {
+  title: "Outcomes",
+  description: "We do not guarantee jobs. Our courses commit to portfolio projects, work reviews, CV support and an internship and freelance pathway.",
+};
 
 const items = [
   ["Portfolio projects", "Every course ends with real projects you can show: code on GitHub, live demos and case studies."],

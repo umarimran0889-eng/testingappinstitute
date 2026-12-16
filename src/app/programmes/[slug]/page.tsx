@@ -12,7 +12,7 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const c = getCourse((await params).slug);
-  return { title: c ? `${c.name} Course` : "Programme" };
+  return { title: c ? `${c.name} Course` : "Programme", description: c?.summary };
 }
 
 export default async function CoursePage({ params }: Props) {

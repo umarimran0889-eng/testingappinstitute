@@ -5,7 +5,7 @@ export default function Header() {
     <header className="site">
       <div className="container">
         <Link href="/" className="logo">
-          <img src="/logos/logo.svg" alt="Hope Institute" width={300} height={30} style={{ display: "block" }} />
+          <img src="/logos/logo.svg" alt="Hope Institute" width={300} height={30} fetchPriority="high" style={{ display: "block" }} />
         </Link>
         <nav className="main" aria-label="Main">
           <Link href="/programmes">Programmes</Link>
